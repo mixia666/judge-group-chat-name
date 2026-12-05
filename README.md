@@ -4,6 +4,8 @@
 
 A group chat name for "Name the Group Chat Between You and the Judge AI": "The Judge Is Typing... (and Grading Everything)"
 
+One line, 47 characters: a name someone would actually set, funny on the first read.
+
 ## Run it
 
 ```sh
